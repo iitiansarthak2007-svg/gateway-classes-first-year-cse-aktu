@@ -1,106 +1,127 @@
-# 🎓 GATEWAY CLASSES – AKTU PAID BATCH NOTES
 
-### AKTU B.Tech CSE | First Year
+<div align="center">
 
-**Prepare Smarter. Study Better. Stay Ahead! 🚀**
+# 🎓 AKTU FIRST YEAR STUDY MATERIAL
 
-Get access to Gateway Classes AKTU Paid Batch Notes for B.Tech CSE First Year.
+### B.Tech CSE • Semester 01 • Session 2026–27
 
----
+**Study Smarter. Prepare Better. Stay Ahead. 🚀**
 
-## 🔥 LIMITED-TIME SPECIAL OFFER
-
-# 💰 ₹51 ONLY
-
-*Special introductory price – Limited Time Only!*
+![AKTU](https://img.shields.io/badge/University-AKTU-blue?style=for-the-badge)
+![Semester](https://img.shields.io/badge/Semester-01-orange?style=for-the-badge)
+![Session](https://img.shields.io/badge/Session-2026--27-purple?style=for-the-badge)
+![Stream](https://img.shields.io/badge/Stream-CSE-green?style=for-the-badge)
 
 ---
 
-## 🎓 BATCH DETAILS – NOTES SOURCE
+## 📚 EXPLORE THE STUDY COLLECTION
 
-<p align="center">
-  <img width="411" height="472" alt="Gateway Classes AARMBH Batch 2.0" src="https://github.com/user-attachments/assets/d58fb18f-da37-42ba-9198-f5a7a83b6dbc"/>
-</p>
+| 📦 Collection Size | 📄 Total Files | 📁 Folders |
+| :---: | :---: | :---: |
+| **3.29 GB** | **379** | **32** |
 
-<p align="center">
-  GATEWAY CLASSES – AARMBH BATCH 2.0
-  <br/>
-  AKTU B.Tech First Year | Semester 1 Combo
-  <br/>
-  CSE Stream (All Branches) | New Syllabus 2026–27
-</p>
+</div>
+
+---
+
+## 🎯 ABOUT THE COLLECTION
+
+A digital study-material collection for AKTU B.Tech
+First Year students following the 2026–27 syllabus.
+
+Designed to help students organize their study resources
+and prepare for semester examinations.
+
+## 📋 BATCH INFORMATION
 
 | Details | Information |
-|---|---|
-| Institute | Gateway Classes |
-| Batch Name | AARMBH BATCH 2.0 |
+| :--- | :--- |
+| University | AKTU |
 | Course | B.Tech First Year |
 | Stream | CSE (All Branches) |
-| Semester | 1st Semester |
-| Syllabus | New Syllabus 2026–27 |
-
-### 📚 ABOUT THESE NOTES
-
-- Gateway Classes AARMBH BATCH 2.0 Sem-I Combo study materials.
-- Designed for AKTU B.Tech First Year students.
-- Covers CSE Stream (All Branches).
-- Digital PDF study-material collection.
-- Convenient Google Drive access.
-
-**Note:** This offering includes digital study materials only. It does not include official batch enrollment, live classes, recorded lectures, or other paid course services.
+| Semester | Semester 01 |
+| Academic Session | 2026–27 |
+| Referenced Source | Gateway Classes |
+| Referenced Batch | AARMBH Batch 2.0 |
+| Delivery Format | Digital Study Materials |
+| Collection Size | 3.29 GB |
+| Total Files | 379 |
+| Total Folders | 32 |
 
 ---
 
-## 📚 WHAT YOU GET
+## ✨ COLLECTION HIGHLIGHTS
 
-- Gateway Classes AKTU Paid Batch Notes
-
----
-
-## 📂 STUDY MATERIAL COLLECTION
-
-📥 **[CLICK HERE TO VIEW GOOGLE DRIVE COLLECTION](https://drive.google.com/drive/folders/1vyQmURVRJToIUokySBkVtdL0FIamAk6l?usp=sharing)**
-
----
-
-## 💳 HOW TO GET ACCESS
-
-1. Contact me directly on WhatsApp.
-2. Send **"AKTU NOTES"**.
-3. Confirm the price and material details.
-4. Pay ₹51.
-5. Receive access after payment verification.
+- 📚 Organized digital study resources
+- 📁 Folder-based material arrangement
+- 🎓 First-year engineering study support
+- 💻 Digital access
+- 📖 Semester examination preparation
+- 📱 Study at your convenience
 
 ---
 
-## 📲 CONTACT & ORDER NOW
+## 📸 COLLECTION DETAILS
 
-**WhatsApp Number: +91 96820 49419**
+The local collection contains 379 files
+organized across 32 folders.
 
-👉 **[CLICK HERE TO MESSAGE ON WHATSAPP](https://wa.me/919682049419?text=AKTU%20NOTES)**
+<!-- Upload your folder-properties screenshot as
+collection-preview.png to display it here. -->
 
-### 📷 SCAN TO CHAT ON WHATSAPP
+<div align="center">
 
-<p align="center">
-  <a href="https://wa.me/919682049419?text=AKTU%20NOTES">
-    <img src="https://api.qrserver.com/v1/create-qr-code/?size=350x350&data=https%3A%2F%2Fwa.me%2F919682049419%3Ftext%3DAKTU%2520NOTES" width="250" alt="Gateway Classes WhatsApp QR Code"/>
-  </a>
-</p>
+<img src="./collection-preview.png" width="350"
+alt="Study material collection details">
 
-<p align="center">
-  **Scan the QR code to start your WhatsApp conversation instantly!**
-</p>
+</div>
 
 ---
 
-## ⏳ DON'T MISS OUT!
+## ❓ FREQUENTLY ASKED QUESTIONS
 
-Get your AKTU First Year Paid Batch Notes at a special price of just **₹51**.
+### Which semester is this collection for?
 
-**Limited-Time Offer – Contact Now on WhatsApp!**
+AKTU B.Tech CSE First Year, Semester 1.
+
+### What is the total collection size?
+
+Approximately 3.29 GB.
+
+### Does this include official batch enrollment?
+
+No. This is not an official course enrollment.
+
+### Does this include live or recorded classes?
+
+No live classes, recorded lectures or official
+course services are included in this offering.
+
+### Are these materials authorized for resale?
+
+Distribution and resale require permission
+from the respective copyright owners.
 
 ---
 
-© Gateway Classes | AKTU B.Tech CSE First Year
+## ⚖️ COPYRIGHT & DISCLAIMER
 
-*Disclaimer: This is an independent paid digital study-material offering and is not an official Gateway Classes enrollment or affiliation. Gateway Classes and its batch materials are referenced solely to identify the source of the notes. Distribution and resale are subject to the original content owner's permission. No affiliation or endorsement is implied.*
+This is an independent study-resource project.
+It is not affiliated with or endorsed by Gateway
+Classes or AKTU.
+
+All third-party materials belong to their
+respective copyright owners.
+
+Commercial distribution is subject to the
+original content owner's authorization.
+
+---
+
+<div align="center">
+
+### 🎓 Learn Today. Lead Tomorrow.
+
+**AKTU B.Tech | First Year | 2026–27**
+
+</div>
