@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" role="img" aria-label="Semester 1 Study Materials - Independent Seller">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1633"/>
+      <stop offset="1" stop-color="#16295A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8860B"/>
+      <stop offset="0.5" stop-color="#F7D774"/>
+      <stop offset="1" stop-color="#C9A227"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#F7D774" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#dots)"/>
+  <rect x="14" y="14" width="1172" height="332" rx="16" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <!-- book icon -->
+  <g transform="translate(90,95)" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 20 Q50 0 100 20 V150 Q50 130 0 150 Z"/>
+    <path d="M100 20 Q150 0 200 20 V150 Q150 130 100 150 Z"/>
+  </g>
+  <text x="340" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="url(#gold)">Semester 1 Study Materials</text>
+  <text x="342" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#E8ECF8">Organised digital notes &amp; resources · Delivered via Google Drive</text>
+  <rect x="342" y="226" width="250" height="52" rx="26" fill="url(#gold)"/>
+  <text x="467" y="262" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#0A1633">Just ₹51</text>
+  <text x="620" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#C9D3EE">379 files · 32 folders · 3.29 GB</text>
+  <text x="600" y="326" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9FB0D8">Independent seller · Not affiliated with or endorsed by Gateway Classes</text>
+</svg>
