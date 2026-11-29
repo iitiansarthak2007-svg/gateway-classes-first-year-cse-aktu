@@ -1,22 +1,16 @@
-
 <div align="center">
 
-# 🎓 AKTU FIRST YEAR STUDY MATERIAL
+# 🎓 AKTU FIRST YEAR STUDY RESOURCES
 
-### B.Tech CSE • Semester 01 • Session 2026–27
+### B.Tech CSE · Semester 01 · 2026–27
 
-**Study Smarter. Prepare Better. Stay Ahead. 🚀**
+**Study Smarter. Prepare Better. Stay Ahead.**
 
-![AKTU](https://img.shields.io/badge/University-AKTU-blue?style=for-the-badge)
-![Semester](https://img.shields.io/badge/Semester-01-orange?style=for-the-badge)
-![Session](https://img.shields.io/badge/Session-2026--27-purple?style=for-the-badge)
-![Stream](https://img.shields.io/badge/Stream-CSE-green?style=for-the-badge)
+![AKTU](https://img.shields.io/badge/University-AKTU-174EA6?style=for-the-badge)
+![Semester](https://img.shields.io/badge/Semester-01-F59E0B?style=for-the-badge)
+![Session](https://img.shields.io/badge/Session-2026--27-7047EB?style=for-the-badge)
 
----
-
-## 📚 EXPLORE THE STUDY COLLECTION
-
-| 📦 Collection Size | 📄 Total Files | 📁 Folders |
+| 📦 Collection size | 📄 Files | 📁 Folders |
 | :---: | :---: | :---: |
 | **3.29 GB** | **379** | **32** |
 
@@ -24,104 +18,55 @@
 
 ---
 
-## 🎯 ABOUT THE COLLECTION
+## 📚 Collection overview
 
-A digital study-material collection for AKTU B.Tech
-First Year students following the 2026–27 syllabus.
-
-Designed to help students organize their study resources
-and prepare for semester examinations.
-
-## 📋 BATCH INFORMATION
+An organized digital study-resource collection intended for AKTU B.Tech first-year CSE students.
 
 | Details | Information |
 | :--- | :--- |
 | University | AKTU |
 | Course | B.Tech First Year |
-| Stream | CSE (All Branches) |
-| Semester | Semester 01 |
-| Academic Session | 2026–27 |
-| Referenced Source | Gateway Classes |
-| Referenced Batch | AARMBH Batch 2.0 |
-| Delivery Format | Digital Study Materials |
-| Collection Size | 3.29 GB |
-| Total Files | 379 |
-| Total Folders | 32 |
+| Stream | CSE |
+| Semester | 01 |
+| Academic session | 2026–27 |
+| Referenced source | Gateway Classes |
+| Referenced batch | AARMBH Batch 2.0 |
 
----
-
-## ✨ COLLECTION HIGHLIGHTS
-
-- 📚 Organized digital study resources
-- 📁 Folder-based material arrangement
-- 🎓 First-year engineering study support
-- 💻 Digital access
-- 📖 Semester examination preparation
-- 📱 Study at your convenience
-
----
-
-## 📸 COLLECTION DETAILS
-
-The local collection contains 379 files
-organized across 32 folders.
-
-<!-- Upload your folder-properties screenshot as
-collection-preview.png to display it here. -->
+## 📂 Collection snapshot
 
 <div align="center">
+<img src="./collection-preview.png" width="350" alt="Local folder properties showing 3.29 GB, 379 files and 32 folders">
 
-<img src="./collection-preview.png" width="350"
-alt="Study material collection details">
-
+*Local folder properties — collection size and file count.*
 </div>
 
----
+## ✨ Highlights
 
-## ❓ FREQUENTLY ASKED QUESTIONS
+- Organized folder-based collection
+- Digital study resources
+- First-year semester preparation focus
 
-### Which semester is this collection for?
+## ❓ Frequently asked questions
 
-AKTU B.Tech CSE First Year, Semester 1.
+**Is this official batch enrollment?**  
+No. This project is independent and does not include official course services.
 
-### What is the total collection size?
+**Does the snapshot verify syllabus coverage?**  
+No. It confirms the local collection size and file count only.
 
-Approximately 3.29 GB.
+**Can third-party materials be distributed?**  
+Distribution and commercial resale require authorization from the respective copyright owners.
 
-### Does this include official batch enrollment?
+## ⚖️ Copyright and disclaimer
 
-No. This is not an official course enrollment.
-
-### Does this include live or recorded classes?
-
-No live classes, recorded lectures or official
-course services are included in this offering.
-
-### Are these materials authorized for resale?
-
-Distribution and resale require permission
-from the respective copyright owners.
-
----
-
-## ⚖️ COPYRIGHT & DISCLAIMER
-
-This is an independent study-resource project.
-It is not affiliated with or endorsed by Gateway
-Classes or AKTU.
-
-All third-party materials belong to their
-respective copyright owners.
-
-Commercial distribution is subject to the
-original content owner's authorization.
+This independent project is not affiliated with or endorsed by Gateway Classes or AKTU. Third-party materials belong to their respective rights holders. Access and commercial distribution are subject to appropriate authorization.
 
 ---
 
 <div align="center">
 
-### 🎓 Learn Today. Lead Tomorrow.
+**Learn Today. Lead Tomorrow.**
 
-**AKTU B.Tech | First Year | 2026–27**
+AKTU · B.Tech CSE · First Year
 
 </div>
