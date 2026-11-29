@@ -1,99 +1,86 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="AKTU First Year Study Resource Index" />
+<img src="./assets/banner.svg" width="100%" alt="AKTU Semester 1 study materials — ₹51" />
 
-![AKTU](https://img.shields.io/badge/AKTU-B.Tech-2563eb?style=for-the-badge)
-![CSE](https://img.shields.io/badge/STREAM-CSE-0f766e?style=for-the-badge)
-![Semester](https://img.shields.io/badge/SEMESTER-01-7c3aed?style=for-the-badge)
-![Session](https://img.shields.io/badge/SESSION-2026--27-eab308?style=for-the-badge)
+![Session](https://img.shields.io/badge/SESSION-2026--27-2563eb?style=for-the-badge) ![Semester](https://img.shields.io/badge/SEMESTER-01-7c3aed?style=for-the-badge) ![Stream](https://img.shields.io/badge/STREAM-CSE-0f766e?style=for-the-badge)
 
-[Order now](#-order--payment) · [Collection overview](#-collection-overview) · [Batch reference](#-batch-reference) · [FAQ](#-faq)
+### Your first semester. Your study resources. One collection.
 
-## ₹51 ONLY · One-time payment
-
-[![Order on WhatsApp](https://img.shields.io/badge/ORDER_ON-WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919682049419?text=AKTU%20NOTES)
-
-</div>
-
----
-
-## 📂 Collection overview
-
-| 📦 Storage | 📄 Files | 📁 Folders |
+| 📦 Collection | 📄 Files | 📁 Folders |
 | :---: | :---: | :---: |
 | **3.29 GB** | **379** | **32** |
 
-A paid digital study-material archive for AKTU first-year CSE students. The figures above describe the folder shown below, not a verified inventory of course content.
+## ₹51 / One-time payment
 
-<details>
-<summary><b>View collection screenshot</b></summary>
-<br>
-<img src="./assets/collection.png" width="340" alt="Local folder properties" />
-</details>
+[![Ask on WhatsApp](https://img.shields.io/badge/ASK_BEFORE_BUYING-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919682049419?text=Hello%2C%20I%20want%20details%20of%20the%20AKTU%20Semester%201%20notes.)
 
-## 🎓 Batch reference
-
-<table>
-<tr><td width="42%"><img src="./assets/batch-reference.png" alt="Gateway Classes course listing reference" /></td><td>
-<h3>Gateway Classes — AARAMBH Batch 2.0</h3>
-<b>AKTU B.Tech First Year</b><br><br>
-CSE stream (all branches)<br>
-Advertised syllabus: 2026–27<br>
-Official listing: Semester I + II combo<br>
-Local archive focus: Semester I<br><br>
-<i>Source reference only; not an official partnership or course offer.</i>
-</td></tr>
-</table>
-
-## 📘 Study resource index
-
-| Field | Details |
-| :--- | :--- |
-| University | Dr. A.P.J. Abdul Kalam Technical University |
-| Programme | B.Tech First Year |
-| Stream | CSE |
-| Focus | Semester I |
-| Session | 2026–27 |
-| Archive status | Local collection; contents not independently verified |
-
-## 💳 Order & payment
-
-<div align="center">
-
-### ₹51 — Digital study materials only
-
-<img src="./assets/payment-qr.png" width="240" alt="UPI payment QR for 51 rupees" />
-
-**UPI ID:** `9682049419@kotakbank`
-
-[![Contact seller](https://img.shields.io/badge/CHAT_ON-WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919682049419?text=AKTU%20NOTES)
+[Collection](#collection) • [Source](#source) • [Payment](#payment) • [FAQ](#faq)
 
 </div>
 
-1. Contact the seller to confirm material coverage and access terms.
-2. Scan the QR using a UPI app and verify the recipient and ₹51 amount before paying.
-3. Send payment confirmation privately on WhatsApp. Never share your UPI PIN or OTP.
-4. Receive access after payment verification.
+---
 
-## 💬 FAQ
+## Collection
 
-**Does this repository include official course enrollment?**  
-No. Only digital study materials are offered; live classes, recorded lectures and official enrollment are not included.
+A digital study-material collection for AKTU B.Tech first-year CSE students, focused on Semester I. Review the subject list and access terms with the seller before purchasing.
 
-**Does the archive cover every subject?**  
-Subject coverage has not been independently verified.
+| Included | Details |
+| :--- | :--- |
+| Study resources | Digital notes and study materials |
+| Academic focus | AKTU B.Tech CSE, Semester I |
+| Session | 2026–27 |
+| Delivery | Google Drive access after payment verification |
+| Price | ₹51, one-time |
 
-**Can third-party materials be distributed or sold?**  
-The seller states that resale permission has been obtained from the rights holder. This is an independent offering, not an official Gateway Classes course purchase.
+<details>
+<summary><b>📂 View original folder statistics</b></summary>
+<br>
+<img src="./assets/collection.png" width="340" alt="Folder properties: 3.29 GB, 379 files, 32 folders" />
+</details>
+
+## Source
+
+<table><tr><td width="40%"><img src="./assets/batch-reference.png" alt="Original course listing" /></td><td><h3>Gateway Classes — AARAMBH Batch 2.0</h3>AKTU B.Tech First Year · CSE Stream<br>Advertised syllabus: 2026–27<br>Original course listing: Semester I + II combo<br><b>This offering: Semester I materials only</b><br><br>Source reference, not official enrollment or affiliation.</td></tr></table>
+
+## Payment
+
+<div align="center">
+
+### Scan & Pay — ₹51
+
+<img src="./assets/payment-qr.png" width="340" alt="Original Google Pay QR for ₹51" />
+
+**UPI ID:** `educationwithsarthak-1@oksbi`
+
+[![Confirm access](https://img.shields.io/badge/CONFIRM_PAYMENT-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919682049419?text=Hello%2C%20I%20want%20to%20confirm%20my%20AKTU%20notes%20order.)
+
+</div>
+
+1. Ask for the subject list, sample availability and access terms on WhatsApp.
+2. Confirm the recipient name and ₹51 amount in your UPI app before paying.
+3. Send payment confirmation privately; never share your PIN or OTP.
+4. Receive the access details after payment verification.
+
+## FAQ
+
+**Is this free?** No. The stated one-time price is ₹51.
+
+**Is this official Gateway Classes enrollment?** No. This offering is for digital study materials only, not live classes, recorded lectures or official enrollment.
+
+**Are all subjects included?** Confirm the exact file and subject list before buying. Folder statistics do not establish complete syllabus coverage.
+
+**How do I receive access?** Contact the seller for Google Drive access after payment verification.
+
+**What about refunds or access issues?** Confirm the applicable terms before payment and contact the seller privately for support.
 
 ---
 
 <div align="center">
 
-### Learn consistently. Build your future.
+### Study with purpose. Prepare with confidence.
 
-Independent paid study-material offering · Not affiliated with AKTU or Gateway Classes.
+Independent study-material offering. Not affiliated with or endorsed by Gateway Classes or AKTU. The seller states that resale permission has been obtained; this has not been independently verified. All third-party names and imagery belong to their respective owners.
 
-All third-party names and imagery belong to their respective owners.
+[Back to top](#)
 
 </div>
